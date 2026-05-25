@@ -18,4 +18,4 @@
 Python | SQL | Excel | Git | GitHub
 
 ## Connect With Me
-LinkedIn: your-linkedin-link
+LinkedIn: https://www.linkedin.com/in/tejasvi-singh-070820368/
