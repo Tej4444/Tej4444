@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Tejasvi Singh 👋
 
-<!--
-**Tej4444/Tej4444** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IIT Madras BS in Data Science student
 
-Here are some ideas to get you started:
+## Currently Learning
+- Python
+- SQL
+- Data Analytics
+- Statistics
+- Machine Learning basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals
+- Become industry-ready in Data Science
+- Build real-world projects
+- Contribute to open source
+
+## Tools & Technologies
+Python | SQL | Excel | Git | GitHub
+
+## Connect With Me
+LinkedIn: your-linkedin-link
